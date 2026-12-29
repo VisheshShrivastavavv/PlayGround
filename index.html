@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#07131c"><title>VICE CITY: Afterglow</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="game">
+  <canvas id="world" aria-label="Vice City game world"></canvas>
+  <div class="vignette"></div>
+  <header class="topbar">
+    <div class="brand"><div class="brandmark">V</div><div><b>VICE CITY</b><small>AFTERGLOW · MIAMI, FL</small></div></div>
+    <div class="top-center"><span class="live-dot"></span><span id="modeLabel">STORY MODE</span><i></i><span id="clock">21:14</span><i></i><span>◉ <b id="onlineCount">2,408</b> ONLINE</span></div>
+    <button class="icon-btn" id="mapBtn" title="Map (M)">⌖ <span>MAP</span></button>
+  </header>
+  <section class="hud-left">
+    <div class="mission-card"><div class="eyebrow"><span class="pulse"></span> CURRENT OBJECTIVE</div><h2 id="missionTitle">A warm welcome</h2><p id="missionText">Get to know the neighborhood. Find the bank downtown.</p><div class="progress"><span id="missionProgress"></span></div></div>
+    <div class="location-card"><span class="pin">⌖</span><div><b id="locationName">OCEAN DRIVE</b><small id="locationSub">Vice Beach · Vice City</small></div></div>
+  </section>
+  <section class="hud-right">
+    <div class="cash-card"><small>WALLET</small><strong id="cash">$2,450</strong><div class="cash-change" id="cashChange">AVAILABLE</div></div>
+    <div class="wanted-card"><small>WANTED LEVEL</small><div class="stars" id="stars">☆☆☆☆☆</div><div class="wanted-caption" id="wantedCaption">KEEP IT CLEAN</div></div>
+    <div class="minimap-wrap"><canvas id="minimap" width="190" height="142"></canvas><div class="map-label">VICE CITY <span>⌖</span></div></div>
+  </section>
+  <section class="hud-bottom-left"><div class="character-switch"><small>YOUR CREW <span>Q TO SWITCH</span></small><div id="crew"></div></div></section>
+  <section class="hud-bottom-right"><div class="vehicle-panel" id="vehiclePanel"><div class="vehicle-icon">▰</div><div class="vehicle-info"><small>VEHICLE</small><b id="vehicleName">SENTINEL XS</b></div><div class="speed"><strong id="speed">0</strong><small>MPH</small></div><div class="fuel"><div class="fuel-head"><span>FUEL</span><b id="fuelText">76%</b></div><div class="fuel-track"><i id="fuelBar"></i></div></div></div><div class="help-pill" id="helpPill"><span class="key">WASD</span> MOVE <span class="sep">·</span><span class="key">E</span> INTERACT <span class="sep">·</span><span class="key">F</span> ENTER / EXIT</div></section>
+  <div class="prompt" id="prompt"><span class="key">E</span><span id="promptText">Interact</span></div>
+  <div class="toast" id="toast"></div>
+  <div class="phone" id="phone"><div class="phone-top"><span>VICE CITY</span><span>9:41</span></div><div class="phone-app">✉</div><div class="phone-title">New message</div><div class="phone-message" id="phoneMessage">Welcome to the city. Keep your head down and your options open.</div><div class="phone-footer">JASON · NOW</div></div>
+  <div class="overlay" id="overlay"><div class="modal">
+    <div class="modal-brand"><span>VICE CITY</span><b>AFTERGLOW</b><i>MIAMI NEVER SLEEPS</i></div>
+    <p class="modal-kicker">A CITY OF SECOND CHANCES</p><h1>Choose your<br><em>own way out.</em></h1>
+    <p class="modal-copy">Three lives. One city. Your story starts on the neon-lit streets of Vice City.</p>
+    <div class="mode-select"><button class="mode-card active" data-mode="story"><span>01 / NARRATIVE</span><b>Story mode</b><small>Follow the crew's first night in the city.</small></button><button class="mode-card" data-mode="online"><span>02 / FREE ROAM</span><b>Online mode</b><small>Explore with other players in the city.</small></button></div>
+    <button class="start-btn" id="startBtn">ENTER VICE CITY <span>→</span></button>
+    <div class="modal-foot">WASD MOVE <i>·</i> E INTERACT <i>·</i> F ENTER VEHICLE <i>·</i> Q SWITCH CHARACTER</div>
+  </div><div class="modal-art"><div class="sunset"></div><div class="art-palm palm-one">♣</div><div class="art-palm palm-two">♣</div><div class="art-skyline"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="art-neon">VICE<br><b>CITY</b></div><span class="art-caption">26° 07' N — 80° 08' W</span></div></div>
+  <div class="map-overlay" id="mapOverlay"><div class="map-panel"><button class="close-map" id="closeMap">×</button><small>VICE CITY / MAP</small><h2>Find your next move.</h2><canvas id="bigmap" width="720" height="490"></canvas><div class="map-legend"><span>● YOU</span><span>◆ MISSION</span><span>■ SERVICES</span><span>▬ TRANSIT</span></div></div></div>
+  <div class="death-overlay" id="deathOverlay"><div><small>VICE CITY EMS</small><h2>That was a long way down.</h2><p>Medical response is on the way.</p><button id="respawn">RECOVER · $500</button></div></div>
+</main>
+<script src="game.js"></script>
+</body></html>
